@@ -3,18 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Статический сайт, развёрнутый на PaaS (GitHub Pages) — лабораторная работа №2 по облачным технологиям, АзТУ">
+    <meta name="color-scheme" content="light dark">
     <title>Мой PaaS Сайт</title>
     <style>
-        body { font-family: Arial, sans-serif; text-align: center; margin-top: 100px; background: #f0f4f8; color: #1f2937; }
-        .badge { background: #0d6efd; color: white; padding: 5px 10px; border-radius: 6px; }
-        .card { display: inline-block; background: white; padding: 30px 50px; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+        body { font-family: Arial, sans-serif; text-align: center; margin: 0; padding: 100px 16px 32px; background: #f0f4f8; color: #1f2937; }
+        .badge { background: #0b5ed7; color: white; padding: 5px 10px; border-radius: 6px; }
+        .card { display: inline-block; max-width: 100%; box-sizing: border-box; background: white; padding: 30px 50px; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+        @media (max-width: 600px) {
+            body { padding-top: 40px; }
+            .card { padding: 24px 20px; }
+            h1 { font-size: 1.5rem; }
+        }
+        @media (prefers-color-scheme: dark) {
+            body { background: #111827; color: #e5e7eb; }
+            .card { background: #1f2937; box-shadow: 0 4px 16px rgba(0,0,0,.4); }
+        }
     </style>
 </head>
 <body>
-    <div class="card">
-        <h1>🚀 Сайт развёрнут в облаке!</h1>
+    <main class="card">
+        <h1><span aria-hidden="true">🚀</span> Сайт развёрнут в облаке!</h1>
         <p>Этот сайт работает на модели <span class="badge">PaaS</span> (GitHub Pages).</p>
         <p>Лабораторная работа №2 · Насиров Музаффар · группа 6223r · АзТУ</p>
-    </div>
+    </main>
 </body>
 </html>
